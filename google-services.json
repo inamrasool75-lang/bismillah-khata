@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "271885354119",
+    "project_id": "bismillah-khata",
+    "storage_bucket": "bismillah-khata.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:271885354119:android:4d3cca8edf139af85da422",
+        "android_client_info": {
+          "package_name": "com.bismillah.khata"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaKacmSngdnuZNY38P-tjj3wDdZy_sAXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
